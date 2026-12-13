@@ -1,0 +1,21 @@
+item_id,checklist_item,owner,due_date,status,source_policy_id,task_status
+CHK-001,Review and approve the employee data privacy policy,HR Manager,2027-01-05,In Progress,POL-PRIV-001,Upcoming
+CHK-002,Maintain the employee personal-data processing inventory,Privacy Coordinator,2027-01-08,In Progress,POL-PRIV-001,Upcoming
+CHK-003,Confirm HR record access is limited to authorised roles,HR Manager,2027-01-10,Not Started,POL-PRIV-001,Upcoming
+CHK-004,Review the employee information retention schedule annually,Privacy Coordinator,2027-01-12,In Progress,POL-PRIV-001,Upcoming
+CHK-005,Verify the employee privacy request contact mailbox is monitored,Privacy Coordinator,2027-01-15,Not Started,POL-PRIV-001,Upcoming
+CHK-006,Review the information security risk register,Security Lead,2027-01-06,In Progress,POL-SEC-001,Upcoming
+CHK-007,Confirm company information has an assigned classification,System Owners,2027-01-09,Not Started,POL-SEC-001,Upcoming
+CHK-008,Check screen-lock and endpoint-protection settings on company devices,IT Administrator,2027-01-11,Not Started,POL-SEC-001,Upcoming
+CHK-009,Review open security incidents and corrective actions,Security Lead,2027-01-13,Not Started,POL-SEC-001,Upcoming
+CHK-010,Review and approve security policy exceptions,Security Lead,2027-01-16,Not Started,POL-SEC-001,Upcoming
+CHK-011,Confirm MFA is enabled for email and remote access,IT Administrator,2027-01-07,In Progress,POL-IAM-001,Upcoming
+CHK-012,Review privileged account approvals,Security Lead,2027-01-10,Not Started,POL-IAM-001,Upcoming
+CHK-013,Complete quarterly access review for critical systems,System Owners,2027-01-14,Not Started,POL-IAM-001,Upcoming
+CHK-014,Verify leaver access removal is recorded,IT Administrator,2027-01-17,Not Started,POL-IAM-001,Upcoming
+CHK-015,Check service accounts have named owners,IT Administrator,2027-01-19,Not Started,POL-IAM-001,Upcoming
+CHK-016,Complete employee code-of-conduct acknowledgement tracking,HR Manager,2027-01-08,In Progress,POL-HR-001,Upcoming
+CHK-017,Review declared conflicts of interest,HR Manager,2027-01-12,Not Started,POL-HR-001,Upcoming
+CHK-018,Review backup job logs for the previous week,IT Administrator,2027-01-09,Not Started,POL-BCP-001,Upcoming
+CHK-019,Perform quarterly restore test for each Critical system,IT Administrator,2027-01-20,Not Started,POL-BCP-001,Upcoming
+CHK-020,Verify critical-system inventory and backup owners,System Owners,2027-01-22,Not Started,POL-BCP-001,Upcoming

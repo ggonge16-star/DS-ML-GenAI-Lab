@@ -1,0 +1,182 @@
+[
+    {
+        "source": "01_Employee_Data_Privacy_Policy.pdf",
+        "chunk_id": 0,
+        "text": "ABC TECHNOLOGIES PVT. LTD.\nEmployee Data Privacy Policy\nDocument ID: POL-PRIV-001   |   Version: 1.0   |   Effective date: 01 December 2026\nPolicy owner: Relevant department head   |   Review cycle: Annual\nDocument status: Fictional sample policy created solely for the RAG/compliance-assistant assessment. It is\nnot legal advice, a certification, or evidence of actual company controls.\n1. Purpose and scope"
+    },
+    {
+        "source": "01_Employee_Data_Privacy_Policy.pdf",
+        "chunk_id": 1,
+        "text": "not legal advice, a certification, or evidence of actual company controls.\n1. Purpose and scope\nThis policy explains how ABC Technologies Pvt. Ltd. collects, uses, stores, shares and protects information\nabout its employees and job applicants. It applies to employees, interns, contractors and authorised HR\npersonnel. It is an internal sample policy for demonstration and does not claim legal certification or regulatory\ncompliance.\n2. Information collected"
+    },
+    {
+        "source": "01_Employee_Data_Privacy_Policy.pdf",
+        "chunk_id": 2,
+        "text": "compliance.\n2. Information collected\nThe company may collect employee name, contact details, work history, role, attendance, payroll details,\nemergency contact information and records required to administer employment. Sensitive personal information\nshould be collected only where there is a documented business need and appropriate approval. Personal\ninformation must not be collected merely because it may be useful later.\n3. Purpose limitation"
+    },
+    {
+        "source": "01_Employee_Data_Privacy_Policy.pdf",
+        "chunk_id": 3,
+        "text": "information must not be collected merely because it may be useful later.\n3. Purpose limitation\nEmployee information may be used for recruitment, onboarding, payroll, benefits administration, workplace\nsafety, access management, performance administration and legal recordkeeping. A new or unrelated use\nrequires review by the HR Manager and Privacy Coordinator before processing begins.\n4. Access and sharing"
+    },
+    {
+        "source": "01_Employee_Data_Privacy_Policy.pdf",
+        "chunk_id": 4,
+        "text": "4. Access and sharing\nAccess is limited to staff who need the information for an authorised work purpose. HR records may be shared\nwith payroll or benefits providers only under an approved business arrangement. Managers receive only the\ninformation needed for their responsibilities. Employee information must not be shared through personal email,\npublic links or unapproved messaging groups.\n5. Retention and deletion"
+    },
+    {
+        "source": "01_Employee_Data_Privacy_Policy.pdf",
+        "chunk_id": 5,
+        "text": "public links or unapproved messaging groups.\n5. Retention and deletion\nHR maintains a record category and retention schedule. Records must be reviewed at least annually. When a\nrecord is no longer required for its stated purpose or an approved retention period, HR coordinates secure\ndeletion unless a legal hold or documented business requirement applies. This sample policy does not specify\nstatutory retention periods.\n6. Employee requests and incidents"
+    },
+    {
+        "source": "01_Employee_Data_Privacy_Policy.pdf",
+        "chunk_id": 6,
+        "text": "statutory retention periods.\n6. Employee requests and incidents\nEmployees may send questions or requests about their personal information to privacy@abc-tech.example. The\nPrivacy Coordinator logs the request, verifies the requester through an approved process and coordinates a\nresponse. Suspected loss, unauthorised disclosure or incorrect access must be reported to\nsecurity@abc-tech.example immediately.\n7. Responsibilities and review"
+    },
+    {
+        "source": "01_Employee_Data_Privacy_Policy.pdf",
+        "chunk_id": 7,
+        "text": "security@abc-tech.example immediately.\n7. Responsibilities and review\nThe HR Manager owns this policy. The Privacy Coordinator maintains the processing inventory and handles\nemployee requests. All staff must protect employee information. The policy is reviewed every 12 months and\nafter a material change to business processes.Approval record (sample): Approved by the relevant department owner for demonstration purposes. No real\norganisation or employee is represented."
+    },
+    {
+        "source": "02_Information_Security_Policy.pdf",
+        "chunk_id": 0,
+        "text": "ABC TECHNOLOGIES PVT. LTD.\nInformation Security Policy\nDocument ID: POL-SEC-001   |   Version: 1.0   |   Effective date: 01 December 2026\nPolicy owner: Relevant department head   |   Review cycle: Annual\nDocument status: Fictional sample policy created solely for the RAG/compliance-assistant assessment. It is\nnot legal advice, a certification, or evidence of actual company controls.\n1. Purpose and scope"
+    },
+    {
+        "source": "02_Information_Security_Policy.pdf",
+        "chunk_id": 1,
+        "text": "not legal advice, a certification, or evidence of actual company controls.\n1. Purpose and scope\nThis policy establishes baseline safeguards for ABC Technologies Pvt. Ltd. information, devices, applications\nand services. It applies to employees, interns, contractors and third parties who are granted access to company\nsystems.\n2. Security responsibilities\nThe Security Lead coordinates the security programme, maintains the risk register and reviews reported"
+    },
+    {
+        "source": "02_Information_Security_Policy.pdf",
+        "chunk_id": 2,
+        "text": "incidents. System owners classify information and approve access. Every user is responsible for protecting\ncredentials, locking devices and reporting suspicious activity.\n3. Information classification\nCompany information is classified as Public, Internal, Confidential or Restricted. Public information is approved\nfor external release. Internal information is for routine company use. Confidential information includes business"
+    },
+    {
+        "source": "02_Information_Security_Policy.pdf",
+        "chunk_id": 3,
+        "text": "plans and customer records. Restricted information includes authentication secrets and highly sensitive records.\nThe owner must label and handle information according to its classification.\n4. Device and workspace security\nCompany devices must use supported operating systems, automatic screen locking and approved endpoint\nprotection where available. Users must lock screens when away from their workspace. Restricted information"
+    },
+    {
+        "source": "02_Information_Security_Policy.pdf",
+        "chunk_id": 4,
+        "text": "must not be left visible in shared areas. Lost or stolen devices must be reported to the Security Lead\nimmediately.\n5. Network and software\nUsers must connect to company systems through approved network and remote-access methods. Unapproved\nsoftware, browser extensions and file-sharing services must not be used for company data. Software installation\nrequires approval from the IT Administrator. Security updates should be applied within the timeline set by IT\nbased on severity."
+    },
+    {
+        "source": "02_Information_Security_Policy.pdf",
+        "chunk_id": 5,
+        "text": "based on severity.\n6. Incident reporting\nSuspected phishing, malware, unauthorised access, data loss or policy violations must be reported to\nsecurity@abc-tech.example immediately. The reporter should preserve relevant evidence and must not attempt\nunauthorised investigation or deletion. The Security Lead records, triages and coordinates containment and\nrecovery.\n7. Exceptions and review\nExceptions require a written business reason, named owner, compensating controls and approval from the"
+    },
+    {
+        "source": "02_Information_Security_Policy.pdf",
+        "chunk_id": 6,
+        "text": "Security Lead. Exceptions are reviewed every 90 days. This policy is reviewed annually or after a significant\nsecurity incident.Approval record (sample): Approved by the relevant department owner for demonstration purposes. No real\norganisation or employee is represented."
+    },
+    {
+        "source": "03_Password_Access_Control_Policy.pdf",
+        "chunk_id": 0,
+        "text": "ABC TECHNOLOGIES PVT. LTD.\nPassword and Access Control Policy\nDocument ID: POL-IAM-001   |   Version: 1.0   |   Effective date: 01 December 2026\nPolicy owner: Relevant department head   |   Review cycle: Annual\nDocument status: Fictional sample policy created solely for the RAG/compliance-assistant assessment. It is\nnot legal advice, a certification, or evidence of actual company controls.\n1. Purpose and scope"
+    },
+    {
+        "source": "03_Password_Access_Control_Policy.pdf",
+        "chunk_id": 1,
+        "text": "not legal advice, a certification, or evidence of actual company controls.\n1. Purpose and scope\nThis policy defines how user identities, passwords and permissions are managed for ABC Technologies Pvt.\nLtd. systems. It applies to employees, interns, contractors, administrators and service accounts.\n2. Unique accounts\nEach person must use an individually assigned account. Shared user accounts are prohibited unless a"
+    },
+    {
+        "source": "03_Password_Access_Control_Policy.pdf",
+        "chunk_id": 2,
+        "text": "Each person must use an individually assigned account. Shared user accounts are prohibited unless a\ndocumented technical exception is approved by the IT Administrator and Security Lead. Service accounts must\nhave a named business owner and must not be used for interactive personal work.\n3. Password requirements\nPasswords must be unique to each company service and must not be reused from personal accounts. Users"
+    },
+    {
+        "source": "03_Password_Access_Control_Policy.pdf",
+        "chunk_id": 3,
+        "text": "should use a company-approved password manager. Passwords must not be sent in chat, email or documents.\nIf a password is suspected to be exposed, the user must change it promptly and report the event to the IT\nAdministrator.\n4. Multi-factor authentication\nMulti-factor authentication (MFA) must be enabled for email, remote access, cloud administration and other\nsystems designated by the Security Lead. MFA recovery methods must be protected. Users must never"
+    },
+    {
+        "source": "03_Password_Access_Control_Policy.pdf",
+        "chunk_id": 4,
+        "text": "systems designated by the Security Lead. MFA recovery methods must be protected. Users must never\napprove an unexpected authentication prompt.\n5. Access approval and least privilege\nA manager requests access for a business need. The system owner approves the requested role before IT\ngrants it. Access must be limited to the minimum permissions required. Privileged access requires separate\napproval from the system owner and Security Lead.\n6. Joiner, mover and leaver process"
+    },
+    {
+        "source": "03_Password_Access_Control_Policy.pdf",
+        "chunk_id": 5,
+        "text": "approval from the system owner and Security Lead.\n6. Joiner, mover and leaver process\nManagers notify HR and IT about new starters, role changes and departures. Access is granted after approval,\nadjusted when responsibilities change and disabled promptly when employment or engagement ends. IT\nrecords the completion of access removal in the access register.\n7. Reviews and emergency access\nSystem owners review access to critical systems at least quarterly. Unneeded access is removed and the"
+    },
+    {
+        "source": "03_Password_Access_Control_Policy.pdf",
+        "chunk_id": 6,
+        "text": "review is recorded. Emergency access must be time-limited, logged and reviewed by the Security Lead after\nuse.\nApproval record (sample): Approved by the relevant department owner for demonstration purposes. No real\norganisation or employee is represented."
+    },
+    {
+        "source": "04_Employee_Code_of_Conduct.pdf",
+        "chunk_id": 0,
+        "text": "ABC TECHNOLOGIES PVT. LTD.\nEmployee Code of Conduct\nDocument ID: POL-HR-001   |   Version: 1.0   |   Effective date: 01 December 2026\nPolicy owner: Relevant department head   |   Review cycle: Annual\nDocument status: Fictional sample policy created solely for the RAG/compliance-assistant assessment. It is\nnot legal advice, a certification, or evidence of actual company controls.\n1. Purpose and scope"
+    },
+    {
+        "source": "04_Employee_Code_of_Conduct.pdf",
+        "chunk_id": 1,
+        "text": "not legal advice, a certification, or evidence of actual company controls.\n1. Purpose and scope\nThis Code describes expected professional behaviour at ABC Technologies Pvt. Ltd. It applies to employees,\ninterns, contractors and anyone representing the company in a work-related setting.\n2. Respectful workplace\nEveryone must treat colleagues, customers and partners with respect. Harassment, bullying, discrimination,"
+    },
+    {
+        "source": "04_Employee_Code_of_Conduct.pdf",
+        "chunk_id": 2,
+        "text": "threats and retaliation are not acceptable. Concerns may be raised with a manager or HR. Reports will be\nhandled discreetly and shared only with people who need to review them.\n3. Conflicts of interest\nEmployees must disclose actual or potential conflicts of interest to the HR Manager before making a decision\nthat could be affected. Examples include evaluating a close relative for a role, accepting a personal benefit from"
+    },
+    {
+        "source": "04_Employee_Code_of_Conduct.pdf",
+        "chunk_id": 3,
+        "text": "a supplier or making company decisions that benefit an outside business in which the employee has an interest.\n4. Gifts and hospitality\nEmployees must not request gifts, cash or personal favours from customers or suppliers. Any offered gift or\nhospitality that could influence, or appear to influence, a business decision must be disclosed to the HR\nManager. The HR Manager records the decision and any conditions.\n5. Confidentiality and company property"
+    },
+    {
+        "source": "04_Employee_Code_of_Conduct.pdf",
+        "chunk_id": 4,
+        "text": "5. Confidentiality and company property\nEmployees must protect confidential business information and use company devices, accounts and software for\nauthorised work. Company information must not be copied to personal storage or disclosed externally without\napproval from the information owner.\n6. Accurate records and responsible communication\nBusiness records, expense claims, timesheets and project updates must be accurate and complete. Employees"
+    },
+    {
+        "source": "04_Employee_Code_of_Conduct.pdf",
+        "chunk_id": 5,
+        "text": "must not knowingly falsify records. Public statements on behalf of the company require approval from the\ndesignated Communications Lead.\n7. Reporting and consequences\nEmployees should report suspected misconduct to HR or their manager. Retaliation against a person who\nraises a concern in good faith is prohibited. HR reviews reports fairly and may recommend corrective action\nconsistent with company procedures.\n8. Acknowledgement and review"
+    },
+    {
+        "source": "04_Employee_Code_of_Conduct.pdf",
+        "chunk_id": 6,
+        "text": "consistent with company procedures.\n8. Acknowledgement and review\nEmployees confirm that they have read and understood this Code during onboarding. HR reviews the Code\nannually and communicates material changes.Approval record (sample): Approved by the relevant department owner for demonstration purposes. No real\norganisation or employee is represented."
+    },
+    {
+        "source": "05_Data_Backup_Recovery_Policy.pdf",
+        "chunk_id": 0,
+        "text": "ABC TECHNOLOGIES PVT. LTD.\nData Backup and Recovery Policy\nDocument ID: POL-BCP-001   |   Version: 1.0   |   Effective date: 01 December 2026\nPolicy owner: Relevant department head   |   Review cycle: Annual\nDocument status: Fictional sample policy created solely for the RAG/compliance-assistant assessment. It is\nnot legal advice, a certification, or evidence of actual company controls.\n1. Purpose and scope"
+    },
+    {
+        "source": "05_Data_Backup_Recovery_Policy.pdf",
+        "chunk_id": 1,
+        "text": "not legal advice, a certification, or evidence of actual company controls.\n1. Purpose and scope\nThis policy defines minimum backup and recovery practices for business data managed by ABC Technologies\nPvt. Ltd. It applies to production systems and business-critical information repositories identified by system\nowners.\n2. Ownership and inventory\nEach system owner maintains an inventory of critical systems, data locations, backup method, backup owner"
+    },
+    {
+        "source": "05_Data_Backup_Recovery_Policy.pdf",
+        "chunk_id": 2,
+        "text": "and recovery dependencies. The IT Administrator coordinates backup operations and maintains the backup\nactivity log.\n3. Backup frequency\nFor systems classified as Critical, backups are performed daily. For systems classified as Important, backups\nare performed at least weekly. System owners may require more frequent backups based on business impact.\nBackup schedules and failures are recorded in the backup activity log.\n4. Protection and separation"
+    },
+    {
+        "source": "05_Data_Backup_Recovery_Policy.pdf",
+        "chunk_id": 3,
+        "text": "Backup schedules and failures are recorded in the backup activity log.\n4. Protection and separation\nBackups must be access-controlled and protected against unauthorised alteration or deletion. Where supported,\nat least one backup copy should be logically or physically separated from the production environment. Backup\ncredentials must be restricted to authorised administrators.\n5. Retention"
+    },
+    {
+        "source": "05_Data_Backup_Recovery_Policy.pdf",
+        "chunk_id": 4,
+        "text": "credentials must be restricted to authorised administrators.\n5. Retention\nThe default sample retention schedule is 30 daily copies and 12 monthly copies, subject to storage capacity,\nbusiness requirements and any applicable legal hold. System owners document approved deviations. This\nschedule is a demonstration setting, not a statement of statutory requirements.\n6. Restore testing\nThe IT Administrator performs a restore test for each Critical system at least once every quarter. Important"
+    },
+    {
+        "source": "05_Data_Backup_Recovery_Policy.pdf",
+        "chunk_id": 5,
+        "text": "systems are tested at least twice per year. Test results record the system, date, data restored, outcome, issues\nand corrective actions. A successful backup job alone does not prove that data can be restored.\n7. Recovery and incident handling\nWhen data loss or service disruption occurs, the system owner notifies the IT Administrator and Security Lead.\nThe response team identifies the affected service, selects an appropriate recovery point, restores data in a"
+    },
+    {
+        "source": "05_Data_Backup_Recovery_Policy.pdf",
+        "chunk_id": 6,
+        "text": "controlled manner and validates integrity with the system owner before returning the service to normal use.\n8. Review\nThe IT Administrator reviews backup logs weekly. System owners review the system inventory quarterly. This\npolicy is reviewed annually and after a major recovery event.Approval record (sample): Approved by the relevant department owner for demonstration purposes. No real\norganisation or employee is represented."
+    }
+]
